@@ -2,7 +2,7 @@
 ## 180320
 We wrote a draft for our proposal and assign different parts for everyone.
 The screenshot is a record for this meeting.
-![](https://drive.google.com/open?id=1tqqJTNjVBzZUkDR6GO7Dv33FYFu1QPZ4)
+https://drive.google.com/file/d/1tqqJTNjVBzZUkDR6GO7Dv33FYFu1QPZ4/view?usp=sharing
 
 
 ## 210320
