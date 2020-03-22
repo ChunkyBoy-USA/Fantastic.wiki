@@ -15,3 +15,4 @@ Added some items into the Trello, and everyone gets assigned different jobs: htt
 3. Need a Spotify account to investigate Spotify API
 4. Get up Git branches stuff.
 5. Make a prototype for our UI.
+6. Mockplus
