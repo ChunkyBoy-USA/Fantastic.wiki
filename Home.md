@@ -1,12 +1,16 @@
 # Meeting Record
 ## 180320
-We discussed what we are going to do next. 
+We wrote a draft for our proposal and assign different parts for everyone.
 The screenshot is a record for this meeting.
 
-## 210320
 
-## 230320
-1. Added some items into the trello, and everyone gets assigned different jobs.
-2. Decide to use Firebase for our database.
-3. Use the same check-style file to keep our code in the same style.
+## 210320
+We finished our parts for the proposal and had a peer-review for each other.
+We reformat the draft into a formal document.
+
+## 230320 
+Added some items into the Trello, and everyone gets assigned different jobs: https://trello.com/invite/b/UJYF447D/f485825386ead0b9bd0411ef57f9b409/compsci732-softeng750
+1. Decide to use Firebase for our database.
+2. Use the same check-style file to keep our code in the same style, and decide which style should use.
+3. Need a Spotify account to investigate Spotify API
 4.
