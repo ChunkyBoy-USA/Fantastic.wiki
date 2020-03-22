@@ -13,4 +13,5 @@ Added some items into the Trello, and everyone gets assigned different jobs: htt
 1. Decide to use Firebase for our database.
 2. Use the same check-style file to keep our code in the same style, and decide which style should use.
 3. Need a Spotify account to investigate Spotify API
-4.
+4. Get up Git branches stuff.
+5. Make a prototype for our UI.
