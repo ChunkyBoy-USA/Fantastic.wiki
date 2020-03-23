@@ -5,8 +5,8 @@
 ## 1. Add these code to your package.json and then rebuild your project.<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/1.png)
 
-## 2. Copy this `.eslintrc.js` in the root path of your project.<br/>
-
+## 2. Copy the `.eslintrc.js` in the zip file onto the root path of your project.<br/>
+[copy.zip](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/copy.zip)<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/2.png)
 
 
