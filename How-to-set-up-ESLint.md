@@ -21,7 +21,7 @@
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/5.png)
 
 ## 6. Set up your shortcut for "Fix ESLint problems", in this case, is "command+option+i". <br/>
-   Then you can try it in one of your JS files which contains red indentations.<br/>
+  ##  Then you can try it in one of your JS files which contains red indentations.<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/6.png)
 
 ## 7. You must solve all ESLint problems, otherwise, you will see these messages after you click the commit button.<br/>
