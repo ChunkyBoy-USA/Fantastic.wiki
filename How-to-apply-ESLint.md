@@ -1,4 +1,4 @@
-# This instruction will show how to set up ESLint and it is base on IntelliJ IDE.
+# This instruction will show how to set up ESLint. It is base on IntelliJ IDE.
 
 ## Author: Jimmy Ma
 
