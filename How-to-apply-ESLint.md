@@ -1,6 +1,6 @@
 # This instruction will show how to set up ESLint. It is base on IntelliJ IDE.
 
-## Author: Jimmy Ma
+
 
 ## 1. Add these code to your package.json and then rebuild your project.<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/1.png)
