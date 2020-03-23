@@ -5,8 +5,11 @@
 ## 1. Add these code to your package.json and then rebuild your project.<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/1.png)
 
-## 2. Create a .eslintrc.js in the root path of your project.<br/>
+## 2. Copy this `.eslintrc.js` in the root path of your project.<br/>
+
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/2.png)
+
+
 
 ## 3. Change your setting in the ESLint as shown below:<br/>
 ![](https://github.com/MaYatKit/OpenGL-ES-Android-Pratice/blob/master/3.png)
