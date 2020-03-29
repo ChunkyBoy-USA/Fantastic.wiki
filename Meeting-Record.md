@@ -13,11 +13,10 @@ We reformat the draft into a formal document.
 Added some items into the Trello, and everyone gets assigned different jobs: https://trello.com/invite/b/UJYF447D/f485825386ead0b9bd0411ef57f9b409/compsci732-softeng750
 1. Decide to use Firebase for our database.
 2. Use the same check-style file to keep our code in the same style, and decide which style should use.
-3. Need a Spotify account to investigate Spotify API
-
-## 230320 
-1. Go over our code style rules and prototypes for the interface.
-2. 
+3. Need a Spotify account to investigate Spotify API 
 4. Get up Git branches stuff.
 5. Make a prototype for our UI and assign different pages for everyone.
 6. Use Mockplus to do the prototype.
+
+
+## 300320 
