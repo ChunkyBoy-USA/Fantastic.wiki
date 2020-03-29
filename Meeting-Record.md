@@ -20,3 +20,5 @@ Added some items into the Trello, and everyone gets assigned different jobs: htt
 
 
 ## 300320 
+1. Go over the code styles and prototypes.
+2. 
