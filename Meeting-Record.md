@@ -20,5 +20,8 @@ Added some items into the Trello, and everyone gets assigned different jobs: htt
 
 
 ## 300320 
-1. Go over the code styles and prototypes.
+1. Go over the code styles and prototypes:
+https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototype%20for%20main%20page.png
+
+
 2. 
