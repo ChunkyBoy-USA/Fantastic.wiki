@@ -29,4 +29,4 @@ Main Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototy
 
 ## 070420
 This meeting was more focused on the backend implementation of the app, as most of the focus has been on the frontend up until now. The individual components for the frontend were completed last week, and just needed to be put together for the page layouts. The main points covered during the meeting was:
-*Talk through endpoints 
+* Talk through endpoints 
