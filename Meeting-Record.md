@@ -26,3 +26,7 @@ Host Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/host%20
 Main Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototype%20for%20main%20page.png  
 2. List components which we should implement next.
 3. Create a precise list we expect for each component.
+
+## 070420
+This meeting was more focused on the backend implementation of the app, as most of the focus has been on the frontend up until now. The individual components for the frontend were completed last week, and just needed to be put together for the page layouts. The main points covered during the meeting was:
+*Talk through endpoints 
