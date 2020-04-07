@@ -29,4 +29,12 @@ Main Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototy
 
 ## 070420
 This meeting was more focused on the backend implementation of the app, as most of the focus has been on the frontend up until now. The individual components for the frontend were completed last week, and just needed to be put together for the page layouts. The main points covered during the meeting was:
-* Talk through endpoints 
+* Going through the application and noting down the possible endpoints that we want to implement on the server side.
+* Talking over the general design of the database; what fields we needed to store inside. We decided on the party id, playlist, host userID, party name, and other settings such as maximum track length. These may still be changed.
+
+Before the next meeting, we would like to have done:
+* General design of the database
+* Oauth authentication with spotify
+* Routing and page layouts for the frontend using components created last week
+* List and description of API end points we need for the backend
+* Investigate audio playback using spotify
