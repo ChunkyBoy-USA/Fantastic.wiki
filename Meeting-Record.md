@@ -36,5 +36,6 @@ Before the next meeting, we would like to have done:
 * General design of the database
 * Oauth authentication with spotify
 * Routing and page layouts for the frontend using components created last week
+* Incorporating redux into frontend
 * List and description of API end points we need for the backend
 * Investigate audio playback using spotify
