@@ -39,3 +39,11 @@ Before the next meeting, we would like to have done:
 * Incorporating redux into frontend
 * List and description of API end points we need for the backend
 * Investigate audio playback using spotify
+
+## 100420
+This meeting we discussed how to use WebSocket in the backend:
+* The guest can not listen to the song on their own devices.
+* We will import WebSocket in both the backend and the frontend.
+* Just show the invite code under the username.
+* Use MongoDB as our database.
+* implement Search, authorization, playback, init the database before next Wednesday.
