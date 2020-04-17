@@ -47,3 +47,8 @@ This meeting we discussed how to use WebSocket in the backend:
 * Just show the invite code under the username.
 * Use MongoDB as our database.
 * implement Search, authorization, playback, init the database before next Wednesday.
+
+
+## 170420
+
+
