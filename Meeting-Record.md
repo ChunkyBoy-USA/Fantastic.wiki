@@ -55,7 +55,7 @@ This meeting we discussed how to use WebSocket in the backend:
 * Once the host leave the room, playlist will be cleared.
 * The host must exit current room before he create a new one.
 * The host create a party by Spotify account.
-This week we gonna do these:
+# This week we gonna do these:
 * The backend storage the token and create a room id, and then send back a fake playlist and the room id to the host.
 * The host page shows a playlist which is from the backend's data and show the room id on the page.
 * The guest uses the room id to enter the party room and show the same playlist as the host page.
