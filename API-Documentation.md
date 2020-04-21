@@ -6,7 +6,8 @@ Authenticate with Spotify using OAuth
 **Method** : `GET`
 
 Redirects user to Spotify's authentication endpoint. Upon successful authentication,
-redirects user to the client at `http://localhost:3000`
+redirects user to the client at `http://localhost:3000` with a cookie containing the user ID
+for future requests.
 
 # Get Party Details
 Return party details to be used to populate host page after sign in. Reads id from user if in cookie 
