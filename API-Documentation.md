@@ -19,6 +19,7 @@ that is given to the client after successful sign in.
 ## Response Messages
 ### Success
 **Code** : `200 OK` 
+
 **Response** : Party details in the following format
 ```[
   {
