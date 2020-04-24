@@ -60,3 +60,7 @@ This meeting we discussed how to use WebSocket in the backend:
 * The host page shows a playlist which is from the backend's data and show the room id on the page.
 * The guest uses the room id to enter the party room and show the same playlist as the host page.
 * The search API in the backend. (like the Festify).
+
+## 250420
+* Change fetch() to location method for auth api.
+* Randomly generate a roomid 
