@@ -63,4 +63,8 @@ This meeting we discussed how to use WebSocket in the backend:
 
 ## 250420
 * Change fetch() to location method for auth api.
-* Randomly generate a roomid 
+* Randomly generate a roomid.
+* Build a search endpoint in the backend.
+* Build a voting endpoint in the backend.
+* Build an endpoint for adding a song into the playlist for a party.
+* Investage WebSocket and guest page
