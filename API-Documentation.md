@@ -31,6 +31,7 @@ that is given to the client after successful sign in.
           "votes": 1,
           "_id": "5e9e0866d78df799e7367362",
           "uri": "spotify:track:0GjEhVFGZW8afUYGChu3Rr",
+          "name": "Dancing Queen",
           "artist": "ABBA",
           "album": "Arrival",
           "albumIcon": {
@@ -43,6 +44,7 @@ that is given to the client after successful sign in.
           "_id": "5e9e0866d78df799e7367363",
           "uri": "spotify:track:3oEkrIfXfSh9zGnE7eBzSV",
           "artist": "ABBA",
+          "name": "The Winner Takes It All",
           "album": "Super Trouper",
           "albumIcon": {
             "small": "https://i.scdn.co/image/ab67616d000048514d08fc99eff4ed52dfce91fa",
