@@ -113,7 +113,7 @@ that is given to the client after successful sign in.
 
 **URL** : /party
 
-**Method** : `GET`
+**Method** : `POST`
 
 **Request Body** : The party id, and the updated tracks for the party.
 ```{
