@@ -68,3 +68,9 @@ This meeting we discussed how to use WebSocket in the backend:
 * Build a voting endpoint in the backend.
 * Build an endpoint for adding a song into the playlist for a party.
 * Investage WebSocket and guest page
+
+## 020520
+* Complete search logic includes selecting songs and finish the appearance of search results.
+* The guest can use room id to enter the room and display playlist as the host.
+* Endpoints for updating playlist.
+* Finish logics for playback such as next, delete, play and pause.
