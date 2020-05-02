@@ -116,7 +116,8 @@ that is given to the client after successful sign in.
 **Method** : `POST`
 
 **Request Body** : The party id, and the updated tracks for the party.
-```{
+```
+{
     "id": "12345",
     "tracks": 
       [
@@ -133,6 +134,7 @@ that is given to the client after successful sign in.
           }
         }
        ]
+}
 ```
 ## Response Messages
 
