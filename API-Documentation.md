@@ -65,12 +65,13 @@ for future requests.
 Return party details to be used to populate host page after sign in. Reads id from user if in cookie 
 that is given to the client after successful sign in.
 
-**URL** : /party/
+**URL** : /party
 
 **Method** : `GET`
 
 ## Response Messages
 ### Success
+
 **Code** : `200 OK` 
 
 **Response** : Party details in the following format
@@ -108,5 +109,32 @@ that is given to the client after successful sign in.
   }
 ] 
 ```
+# Update Party
 
+**URL** : /party
 
+**Method** : `GET`
+
+**Request Body** : The party id, and the updated tracks for the party.
+```{
+    "id": "12345",
+    "tracks": 
+      [
+        {
+          "votes": 1,
+          "_id": "5e9f68fe0aab73b103e78d85",
+          "name": "Dancing Queen",
+          "uri": "spotify:track:0GjEhVFGZW8afUYGChu3Rr",
+          "artist": "ABBA",
+          "album": "Arrival",
+          "albumIcon": {
+            "small": "https://i.scdn.co/image/ab67616d0000485170f7a1b35d5165c85b95a0e0",
+            "large": "https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0"
+          }
+        }
+       ]
+```
+## Response Messages
+
+### Success
+**Code** : `200 OK`
