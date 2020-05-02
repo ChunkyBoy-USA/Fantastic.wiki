@@ -21,7 +21,7 @@ for future requests.
 ```
 
 ## Response Messages
-###Success
+### Success
 **Code** : `200 OK`
 
 **Response** : Party details in the following format
