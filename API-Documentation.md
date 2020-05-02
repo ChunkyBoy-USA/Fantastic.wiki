@@ -9,18 +9,17 @@ Redirects user to Spotify's authentication endpoint. Upon successful authenticat
 redirects user to the client at `http://localhost:3000` with a cookie containing the user ID
 for future requests.
 
-# Guest Login
+# Get Party Details with Party ID
 
-**URL** : /auth/guest
+**URL** : /party/{partyID}
 
 **Method** : `GET`
 
-**Request Body** : Party ID
+**Request Parameter** : the party id to search for
 ```
-{
-  "id" : "12345" 
-}
+/party/12345
 ```
+
 ## Response Messages
 ###Success
 **Code** : `200 OK`
