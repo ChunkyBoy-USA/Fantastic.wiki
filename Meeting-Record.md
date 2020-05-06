@@ -74,3 +74,9 @@ This meeting we discussed how to use WebSocket in the backend:
 * The guest can use room id to enter the room and display playlist as the host.
 * Endpoints for updating playlist.
 * Finish logics for playback such as next, delete, play and pause.
+
+## 060520
+* Upload search selection onto the backend.
+* Refine the Guest page.
+* Synchronize playlist between the host page and the guest page.
+* Finish playback on the host page.
