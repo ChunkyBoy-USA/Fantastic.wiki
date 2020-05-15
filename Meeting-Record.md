@@ -40,7 +40,7 @@ Before the next meeting, we would like to have done:
 * List and description of API end points we need for the backend
 * Investigate audio playback using spotify
 
-## 100420
+## 100420 
 This meeting we discussed how to use WebSocket in the backend:
 * The guest can not listen to the song on their own devices.
 * We will import WebSocket in both the backend and the frontend.
@@ -49,7 +49,7 @@ This meeting we discussed how to use WebSocket in the backend:
 * implement Search, authorization, playback, init the database before next Wednesday.
 
 
-## 170420
+## 170420 
 * We set up a mangoBD database for our project: 
 * Every host have one access token.
 * Once the host leave the room, playlist will be cleared.
@@ -61,7 +61,7 @@ This meeting we discussed how to use WebSocket in the backend:
 * The guest uses the room id to enter the party room and show the same playlist as the host page.
 * The search API in the backend. (like the Festify).
 
-## 250420
+## 250420 - jobs before next meeting:
 * Change fetch() to location method for auth api.
 * Randomly generate a roomid.
 * Build a search endpoint in the backend.
@@ -69,14 +69,19 @@ This meeting we discussed how to use WebSocket in the backend:
 * Build an endpoint for adding a song into the playlist for a party.
 * Investage WebSocket and guest page
 
-## 020520
+## 020520 - jobs before next meeting:
 * Complete search logic includes selecting songs and finish the appearance of search results.
 * The guest can use room id to enter the room and display playlist as the host.
 * Endpoints for updating playlist.
 * Finish logics for playback such as next, delete, play and pause.
 
-## 060520
+## 060520 - jobs before next meeting:
 * Upload search selection onto the backend.
 * Refine the Guest page.
 * Synchronize playlist between the host page and the guest page.
 * Finish playback on the host page.
+
+## 150520 - jobs before next meeting:
+* sync playlist and playback state
+* sort queue by votes
+* progress bar (should do)
