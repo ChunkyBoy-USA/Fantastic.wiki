@@ -84,4 +84,5 @@ This meeting we discussed how to use WebSocket in the backend:
 ## 150520 - jobs before next meeting:
 * sync playlist and playback state
 * sort queue by votes
+* investigate the Docker
 * progress bar (should do)
