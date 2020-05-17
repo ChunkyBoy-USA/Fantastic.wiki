@@ -86,3 +86,9 @@ This meeting we discussed how to use WebSocket in the backend:
 * sort queue by votes
 * investigate the Docker
 * progress bar (should do)
+
+## 170520 - jobs before next meeting:
+* Return token from backend for the playback function
+* Sync play button between host and guest
+* Investigate Docker stuff
+* Sort the queue by votes
