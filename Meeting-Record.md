@@ -92,3 +92,9 @@ This meeting we discussed how to use WebSocket in the backend:
 * Sync play button between host and guest
 * Investigate Docker stuff
 * Sort the queue by votes
+
+## 190520 - jobs before next meeting:
+* Refine some UI
+* Add an endpoint to provide a token for playback
+* Fix bugs for search
+* Finish playback
