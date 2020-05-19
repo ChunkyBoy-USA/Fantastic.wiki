@@ -10,5 +10,5 @@
     - Client Design
     - Tests
 ### Project Management
-- [[Meeting Records| ]]
+- [[Meeting Record| Meeting Record]]
 - Member Contributions
