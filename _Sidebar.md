@@ -1,7 +1,6 @@
 ## Documentation
-### Home
 ### Application
-- Project Overview
+- Application Overview
 - Server
     - Server Design
     - [[API documentation | API documentation]]
