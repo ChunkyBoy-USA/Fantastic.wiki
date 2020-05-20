@@ -1,30 +1,60 @@
 # Spotify Authentication
-Authenticate with Spotify using OAuth
 
-**URL** : /auth/spotify
-
-**Method** : `GET`
+| URL | Method | Description |
+| --- | ------ | ----------- |
+| /auth/spotify | `GET` | Authenticate with Spotify using OAuth|
 
 Redirects user to Spotify's authentication endpoint. Upon successful authentication,
 redirects user to the client at `http://localhost:3000` with a cookie containing the user ID
 for future requests.
 
+# Refresh Access Token
+
+| URL | Method | Description |
+| --- | ------ | ----------- |
+| /refresh | `POST` | Get new accesstoken with refreshtoken |
+
+**Request Body**: The current accesstoken and the refreshtoken
+```
+{
+    refreshToken: {refreshToken},
+    accessToken: {accessToken}
+}
+```
+## Response
+New accessToken and expiry time
+```
+{
+    accessToken: {accessToken},
+    newExpireTime: {expireTime}
+}
+```
+
+# Search
+| URL | Method | Description |
+| --- | ------ | ----------- |
+| /search?q={ query }&type={ type }&limit={ limit } | `GET` | Call spotify search endpoint for given input |
+
+### Parameters
+| Name | Description |
+| `query` | the input to search for |
+| `type` | what type to search for e.g track, album |
+| `limit` | the amount of results to return |
+
+## Response
+Response is as detailed here : https://developer.spotify.com/documentation/web-api/reference/search/search/
+
 # Get Party Details with Party ID
 
-**URL** : /party/{partyID}
+| URL | Method | Parameters | Description |
+| --- | ------ | ----------- | ---------- |
+| /party/{ partyID } | `GET` | partyID : the party id to search for | Returns tracks and party information of given party ID |
 
-**Method** : `GET`
+### Example : 
+`/party/12345`
 
-**Request Parameter** : the party id to search for
-```
-/party/12345
-```
-
-## Response Messages
-### Success
-**Code** : `200 OK`
-
-**Response** : Party details in the following format
+## Response
+Party details in the following format
 ```[
   {
     "id": "12345",
@@ -60,20 +90,14 @@ for future requests.
 ] 
 ```
 
-# Get Party Details
-Return party details to be used to populate host page after sign in. Reads id from user if in cookie 
-that is given to the client after successful sign in.
+# Get Party Details with host ID
 
-**URL** : /party
+| URL | Method | Description |
+| --- | ------ | ---------- |
+| /party | `GET` | Return party details of host ID in cookie given after sign in |
 
-**Method** : `GET`
-
-## Response Messages
-### Success
-
-**Code** : `200 OK` 
-
-**Response** : Party details in the following format
+## Response
+Party details in the following format
 ```[
   {
     "id": "12345",
@@ -110,9 +134,9 @@ that is given to the client after successful sign in.
 ```
 # Update Party
 
-**URL** : /party
-
-**Method** : `POST`
+| URL | Method | Description |
+| --- | ------ | ---------- |
+| /party | `POST` | Replace party details in database with body |
 
 **Request Body** : The party id, and the updated tracks for the party.
 ```
@@ -122,7 +146,6 @@ that is given to the client after successful sign in.
       [
         {
           "votes": 1,
-          "_id": "5e9f68fe0aab73b103e78d85",
           "name": "Dancing Queen",
           "uri": "spotify:track:0GjEhVFGZW8afUYGChu3Rr",
           "artist": "ABBA",
@@ -135,7 +158,3 @@ that is given to the client after successful sign in.
        ]
 }
 ```
-## Response Messages
-
-### Success
-**Code** : `200 OK`
