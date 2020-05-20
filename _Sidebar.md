@@ -2,9 +2,10 @@
 ### Application
 - Application Overview
 - Server Design
+- Client Design
 - [[API documentation | API documentation]]
 - Tests
-- Client Design
-### Project Management
+### Team
+- Project Management & Github Workflow
 - [[Meeting Record| Meeting Record]]
 - Member Contributions
