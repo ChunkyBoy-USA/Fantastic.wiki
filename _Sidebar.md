@@ -1,13 +1,10 @@
 ## Documentation
 ### Application
 - Application Overview
-- Server
-    - Server Design
-    - [[API documentation | API documentation]]
-    - Tests
-- Client
-    - Client Design
-    - Tests
+- Server Design
+- [[API documentation | API documentation]]
+- Tests
+- Client Design
 ### Project Management
 - [[Meeting Record| Meeting Record]]
 - Member Contributions
