@@ -37,6 +37,7 @@ New accessToken and expiry time
 
 ### Parameters
 | Name | Description |
+| ---- | ----------- |
 | `query` | the input to search for |
 | `type` | what type to search for e.g track, album |
 | `limit` | the amount of results to return |
