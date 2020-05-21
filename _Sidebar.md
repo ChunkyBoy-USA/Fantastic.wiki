@@ -4,7 +4,7 @@
 - Server Design
 - Client Design
 - [[API documentation | API documentation]]
-- Tests
+- [[ Tests | Tests ]]
 ### Team
 - [[Project Management & Github Workflow | Project Management and Git Workflow ]]
 - [[Meeting Record| Meeting Record]]
