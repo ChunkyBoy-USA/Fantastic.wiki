@@ -56,7 +56,7 @@ Response is as detailed here : https://developer.spotify.com/documentation/web-a
 
 ## Response
 Party details in the following format
-```[
+```
   {
     "room_id": "12345",
     "name":"testPlaylist",
@@ -88,8 +88,7 @@ Party details in the following format
         }
       ]
     ]
-  }
-] 
+  } 
 ```
 
 # Get Party Details with host ID
