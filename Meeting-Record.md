@@ -98,3 +98,10 @@ This meeting we discussed how to use WebSocket in the backend:
 * Add an endpoint to provide a token for playback
 * Fix bugs for search
 * Finish playback
+
+## 220520 - jobs before next meeting:
+* Deploy onto google cloud service
+* Fix existing bugs
+* Write an introduction for GitHub page 
+* write test for frontend
+* refine some appearance for frontend
