@@ -1,7 +1,7 @@
 ## Documentation
 ### Application
 - Application Overview
-- Server Design
+- [[Server Design | Server Design]]
 - Client Design
 - [[API documentation | API documentation]]
 - [[ Tests | Tests ]]
