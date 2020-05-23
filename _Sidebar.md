@@ -1,6 +1,6 @@
 ## Documentation
 ### Application
-- Application Overview
+- [[Application Overview | Application Overview]]
 - [[Server Design | Server Design]]
 - Client Design
 - [[API documentation | API documentation]]
