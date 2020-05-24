@@ -1,7 +1,9 @@
 **Emily Zou**: 
 - Set up mongoDB database and schema
-- Spotify oauth and party endpoints
+- Spotify oauth 
+- Party endpoint
 - Sorting tracks by votes
+- Backend tests
 - Documentation
 
 **Jimmy Ma**: 
