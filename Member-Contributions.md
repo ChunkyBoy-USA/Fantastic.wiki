@@ -11,7 +11,7 @@
 - Search endpoint 
 - Access_token refresh endpoint 
 - Synchronization between the host and guests
-- Login and party creation logic for landing page
+- Login and party creation logic in the landing page
 - Frontend of sidebar
 - Frontend of voting
 - Documentation
