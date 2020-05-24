@@ -33,13 +33,14 @@ Users can also search for tracks in the search bar. Tracks that they like can be
 The guest page has a very similar interface as the host page. However, guests have no control over the playback of songs. Guests can search and add songs to the playlist without login their Spotify account. they can also vote for tracks that they like to bump them up the queue.
 
 ### Responsive UI
-![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/responsive.PNG)
-A simple Responsive UI is added so that this App fits into windows with different widths. 
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/responsive.PNG) 
+A simple Responsive UI is implemented so that this App fits into windows with different widths. 
 
 
 ## Tech Stack
 
-This application is built with a MERN stack. MongoDB, Express and Node was used on the backend and React was used on the frontend. Socket.io was used to sync the front and backend.
+This application is built with a MERN stack. MongoDB, Express, and Node were used on the backend. 
+React was used on the frontend. Socket.io was used on both the front and the back end to synchronize data.
 
 ## Future Work
 Some future work that could be done to improve the app include:
