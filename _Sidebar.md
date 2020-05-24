@@ -8,4 +8,4 @@
 ### Team
 - [[Project Management & Github Workflow | Project Management and Git Workflow ]]
 - [[Meeting Record| Meeting Record]]
-- Member Contributions
+- [[Member Contributions| Member Contributions]]
