@@ -22,8 +22,6 @@ The host has control over playback, they can choose to play and pause the curren
 
 Each track has a vote number, tracks with higher votes are placed above those with lower votes.
 
-Any changes in the playlist, for example, changes in votes, new tracks added, or changes in the state of playback, they will be simultaneously reflected in every user's browser who is currently in the party room.
-
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/search.png)
 
 Users can also search for tracks in the search bar. Tracks that they like can be added to the queue by clicking on the track.
@@ -31,6 +29,9 @@ Users can also search for tracks in the search bar. Tracks that they like can be
 ### Guest page
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/guest_page.png)
 The guest page has a very similar interface as the host page. However, guests have no control over the playback of songs. Guests can search and add songs to the playlist without login their Spotify account. they can also vote for tracks that they like to bump them up the queue.
+
+### Synchronisation 
+Any changes in the playlist, for example, changes in votes, new tracks added, or changes in the state of playback, will be simultaneously reflected in every user's browser who is currently in the party room.
 
 ### Responsive UI
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/responsive.PNG) 
