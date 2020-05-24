@@ -1,5 +1,5 @@
 ## Architecture
-<img src="https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/Backend%20Architecture.png" width="650" height="450">
+<img src="https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/backend_architecture.png" width="650" height="450">
 
 The backend uses Node and Express. Application data is stored in a Mongodb Atlas cluster. More details about the backend endpoints can be found in the [[API documentation | API Documentation]]
 
