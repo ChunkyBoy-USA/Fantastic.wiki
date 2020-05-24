@@ -15,3 +15,4 @@
 - Frontend of sidebar
 - GitHub readme.md
 - Frontend of voting
+- Documentation
