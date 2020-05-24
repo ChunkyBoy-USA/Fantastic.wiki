@@ -28,7 +28,7 @@ The guest page has a very similar interface as the host page. However, guests ha
 
 ## Tech Stack
 
-This application is built with a MERN stack. MongoDB, Express and Node was used on the backend and React was used on the frontend.
+This application is built with a MERN stack. MongoDB, Express and Node was used on the backend and React was used on the frontend. Socket.io was used to sync the front and backend.
 
 ## Future Work
 Some future work that could be done to improve the app include:
