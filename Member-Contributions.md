@@ -25,3 +25,7 @@
 - Responsive UI
 - Jest code for testing
 - Documentation
+
+**Clayton**:
+- UI design
+- Landing page component
