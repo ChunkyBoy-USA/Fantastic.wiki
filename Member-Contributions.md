@@ -27,5 +27,5 @@
 - Documentation
 
 **Clayton**:
-- UI design
+- UI design and styling
 - Landing page component
