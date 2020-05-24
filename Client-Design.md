@@ -1,8 +1,12 @@
 
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/Front-end.PNG)
 
-# Host and guest
+## API calls to Node.js server
+  All normal API calls to Node.js backend are done via api.js.
 
-# Playback
+## Playback
+  To play/pause music, calls to Spotify API is needed. After the music is successfully played/paused, changes in the state of the music and the playlist are sent to the redux store via redux-thunk, then the updated playlist in the browser will be uploaded to the node.js server.
 
-# Playlist synchronisation 
+
+
+
