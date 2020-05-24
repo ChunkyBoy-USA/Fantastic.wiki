@@ -8,7 +8,7 @@
   To play/pause music, calls to Spotify API is needed. After the music is successfully played/paused, changes in the state of the music and the playlist are sent to the redux store via redux-thunk, then the updated playlist in the browser will be uploaded to the node.js server.
 
 ## Synchronisation
-Synchronization between a host and guests is conducted through WebSocket.io; on the backend side, access_token will be refresh if it is expired and this included in the refresh.js; the frontend search music by calling endpoints in the search.js.<img src="https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/Structure%20of%20synchronization.png" width="500">
+Synchronization between a host and guests is conducted through WebSocket.io; on the backend side, access_token will be refresh if it is expired and this included in the refresh.js; the frontend search music by calling endpoints in the search.js.<img src="https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/Structure%20of%20synchronization.png" width="700">
 
 
 ## Authentication
