@@ -13,6 +13,5 @@
 - Synchronization between the host and guests
 - Login and party creation logic for landing page
 - Frontend of sidebar
-- GitHub readme.md
 - Frontend of voting
 - Documentation
