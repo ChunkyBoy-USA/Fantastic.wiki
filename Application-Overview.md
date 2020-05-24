@@ -7,23 +7,24 @@ To become a host and create a party, a user needs to sign in with their Spotify 
 Our application consists of three main pages; the landing page, the guest page and the host page. 
 
 ### Landing page
-
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/landing_page.png)
 
 From this page, the user is able to either sign into Spotify and create a party as a host, or input an existing party code and join as a guest. These options will lead the user to the respective guest and host pages.
 
 Hosts signing in for the first time will be redirected to Spotify's Oauth sign in page. After successful sign in, they will be redirected to their party. Currently, a host can only have 1 party. If the host has an ongoing party, this party will be loaded upon sign in.
 
 ### Host page
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/host_page.png)
 
-Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. 
+Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. The host has control over playback. They can choose to play and pause the current track, skip a track and delete a track.
 
-The host has control over playback. They can choose to play and pause the current track, skip a track and delete a track.
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/search.png)
 
 Hosts can search for tracks in the search bar. Tracks that they like can be added to the queue by clicking on the track.
 
 ### Guest page
-
-Unlike the host, the guest has no control over the playback of songs. Guests can still search and add songs to to queue, and vote for tracks that they like to bump them up the queue.
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/guest_page.png)
+The guest page has a very similar interface as the host page. However, guests have no control over the playback of songs. Guests can still search and add songs to to queue, and vote for tracks that they like to bump them up the queue.
 
 ## Tech Stack
 
