@@ -16,11 +16,11 @@ Hosts signing in for the first time will be redirected to Spotify's Oauth sign i
 ### Host page
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/host_page.png)
 
-Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. The host has control over playback. They can choose to play and pause the current track, skip a track and delete a track.
+Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. The host has control over playback, they can choose to play and pause the current track, skip a track and delete a track.
 
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/search.png)
 
-Hosts can search for tracks in the search bar. Tracks that they like can be added to the queue by clicking on the track.
+Users can search for tracks in the search bar. Tracks that they like can be added to the queue by clicking on the track.
 
 ### Guest page
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/guest_page.png)
