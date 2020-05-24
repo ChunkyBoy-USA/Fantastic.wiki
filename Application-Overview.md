@@ -16,7 +16,11 @@ Hosts signing in for the first time will be redirected to Spotify's Oauth sign i
 ### Host page
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/host_page.png)
 
-Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. The host has control over playback, they can choose to play and pause the current track, skip a track and delete a track.
+Each party has a unique party code. This can be found on the left in the sidebar. This code is generated randomly upon sign in and can be shared with others to join the party. 
+
+The host has control over playback, they can choose to play and pause the current track, skip a track and delete a track.
+
+Each track has a vote number, tracks with higher votes are placed above those with lower votes.
 
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/search.png)
 
@@ -24,7 +28,7 @@ Users can search for tracks in the search bar. Tracks that they like can be adde
 
 ### Guest page
 ![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/guest_page.png)
-The guest page has a very similar interface as the host page. However, guests have no control over the playback of songs. Guests can still search and add songs to to queue, and vote for tracks that they like to bump them up the queue.
+The guest page has a very similar interface as the host page. However, guests have no control over the playback of songs. Guests can search and add songs to the playlist without login their Spotify account. they can also vote for tracks that they like to bump them up the queue.
 
 ## Tech Stack
 
