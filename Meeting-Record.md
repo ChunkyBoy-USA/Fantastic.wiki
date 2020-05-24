@@ -21,9 +21,9 @@ Added some items into the Trello, and everyone gets assigned different jobs: htt
 
 ## 300320 
 1. Go over the code styles and prototypes:  
-Guest Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototype_guest_page.png  
-Host Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototype_host_page.png  
-Main Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/prototype_main_page.png  
+Guest Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/prototype_guest_page.png  
+Host Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/prototype_host_page.png  
+Main Page: https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/prototype_main_page.png  
 2. List components which we should implement next.
 3. Create a precise list we expect for each component.
 
