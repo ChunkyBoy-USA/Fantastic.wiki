@@ -15,3 +15,13 @@
 - Frontend of sidebar
 - Frontend of voting
 - Documentation
+
+**Liao Junyu**: 
+- UI components
+- Set up React-router
+- Set up Redux and Redux-thunk
+- Set up socket.io on frontend and backend
+- Playback feature on the frontend
+- Responsive UI
+- Jest code for testing
+- Documentation
