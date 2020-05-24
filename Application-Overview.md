@@ -34,7 +34,7 @@ The guest page has a very similar interface as the host page. However, guests ha
 Any changes in the playlist, for example, changes in votes, new tracks added, or changes in the state of playback, will be simultaneously reflected in every user's browser who is currently in the party room.
 
 ### Responsive UI
-![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/responsive.PNG) 
+![](https://github.com/BennyChun/Group-9-Amethyst-Ant/blob/master/images/responsive.PNG)   
 A simple Responsive UI is implemented so that this App fits into windows with different widths. 
 
 
