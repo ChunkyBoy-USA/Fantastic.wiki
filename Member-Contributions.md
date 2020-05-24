@@ -29,3 +29,5 @@
 **Clayton**:
 - UI design and styling
 - Landing page component
+- Initial search implementation
+- Search frontend
