@@ -2,7 +2,7 @@
 ### Application
 - [[Application Overview | Application Overview]]
 - [[Server Design | Server Design]]
-- Client Design
+- [[Client Design | Client Design]]
 - [[API documentation | API documentation]]
 - [[ Tests | Tests ]]
 ### Team
