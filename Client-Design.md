@@ -7,8 +7,13 @@
 ## Playback
   To play/pause music, calls to Spotify API is needed. After the music is successfully played/paused, changes in the state of the music and the playlist are sent to the redux store via redux-thunk, then the updated playlist in the browser will be uploaded to the node.js server.
 
+## Synchronisation
+
+
 ## Authentication
-If a user wants to be a host, she must login her Spotify premium account and authorize the app(Fantastic).
+If a user wants to be a host, she must log in to her Spotify premium account and authorize the app(Fantastic). 
+
+A user who enters a guest page(as a guest) does not need to log in. A guest can search for music, vote for musics, but cannot listen to the music, or control the playback.
 
 
 
