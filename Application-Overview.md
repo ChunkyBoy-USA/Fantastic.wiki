@@ -31,3 +31,7 @@ The guest page has a very similar interface as the host page. However, guests ha
 This application is built with a MERN stack. MongoDB, Express and Node was used on the backend and React was used on the frontend.
 
 ## Future Work
+Some future work that could be done to improve the app include:
+- Allowing a host to have multiple parties
+- More customisation such as colour themes, changing the party picture/name
+- Allowing users to import an existing playlist from Spotify
