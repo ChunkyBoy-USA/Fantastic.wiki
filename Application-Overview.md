@@ -2,7 +2,7 @@
 
 This application offers a fun way to collaborate on a music playlist for parties and gatherings. Users can create a party and invite others to the party room. Each party member can search tracks that they like and add them to the queue. The order of the play queue is determined by the number of votes on each track. 
 
-To become a host and create a party, a user needs to sign in with their Spotify premium account. Once the party is created, all other users can join without signing in to a Spotify account.
+To become a host and create a party, a user needs to sign in with their **Spotify premium account**. Once the party is created, all other users can join without signing in to a Spotify account.
 
 Our application consists of three main pages; the landing page, the guest page and the host page. 
 
