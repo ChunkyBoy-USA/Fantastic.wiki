@@ -12,9 +12,9 @@ Synchronization between a host and guests is conducted through WebSocket.io; on 
 
 
 ## Authentication
-If a user wants to be a host, she must log in to her Spotify premium account and authorize the app(Fantastic). 
+If a user wants to be a host, she must log in to her Spotify **premium account** and authorize the app(Fantastic). 
 
-A user who enters a guest page(as a guest) does not need to log in. A guest can search for music, vote for musics, but cannot listen to the music, or control the playback.
+A user who enters a guest page(as a guest) does not need to log in. A guest can search for music, vote for music, but cannot listen to the music, or control the playback.
 
 
 
