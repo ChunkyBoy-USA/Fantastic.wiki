@@ -1,4 +1,4 @@
-## Application Walkthrough
+## Application Overview
 
 This application offers a fun way to collaborate on a music playlist for parties and gatherings. Users can create a party and invite others to the party room. Each party member can search tracks that they like and add them to the queue. The order of the play queue is determined by the number of votes on each track. 
 
