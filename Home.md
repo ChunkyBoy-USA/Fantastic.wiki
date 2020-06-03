@@ -1,3 +1,3 @@
-This is a web app belongs to course SOFTENG750/COMSCI732.
+This is a group project repo of SOFTENG750/COMSCI732.
 
-Please check other wiki pages on the right for more information.
+ For more information. Please check the wiki pages on the right.
